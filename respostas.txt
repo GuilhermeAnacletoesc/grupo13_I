@@ -1,0 +1,1 @@
+Menos segurança e caso o local onde a informação está armazenada avarie ou deixe de funcionar perde-se a informação toda.
